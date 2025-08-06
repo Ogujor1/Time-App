@@ -1,0 +1,19 @@
+body{
+  margin: 0;
+}
+.navbar{
+  background:#333;
+  height: 100px;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  font-size: 30px;
+  text-align: center;
+  color: whitesmoke;
+}
+.footer{
+  background-color: aquamarine;
+  display: flex;
+  align-items: center;
+}
